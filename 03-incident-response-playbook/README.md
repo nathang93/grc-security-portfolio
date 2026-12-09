@@ -1,6 +1,6 @@
 # Ransomware Incident Response Playbook — Hops & Co.
 
-This project provides a step-by-step ransomware incident response playbook for Hops & Co., a fictional craft beer bar with 10-15 staff, one site, and no dedicated IT staff. It builds directly on the risks identified in the [risk register](../01-risk-register/risk_register_hops_and_co.xlsx) and the [NIST CSF 2.0 mapping](../02-nist-csf-mapping/Hops-Co-NIST-CSF-2.0-Mapping.xlsx).
+This project provides a step-by-step ransomware incident response playbook for Hops & Co., a fictional craft beer bar with 10-15 staff, one site, and no dedicated IT staff. It builds directly on the risks identified in the [risk register](01-risk-register/Risk Register Hops & Co .xlsx) and the [NIST CSF 2.0 mapping](../02-nist-csf-mapping/Hops-Co-NIST-CSF-2.0-Mapping.xlsx).
 
 ## What this project shows
 
