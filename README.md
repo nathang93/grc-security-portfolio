@@ -1,24 +1,35 @@
-# GRC & Security Analyst Portfolio
+# GRC Security Portfolio
 
-Hi, I'm Nathan. I'm transitioning into cybersecurity and have completed the Google Cybersecurity Certificate. This portfolio shows my work in governance, risk and compliance (GRC) for entry-level security analyst roles.
+A portfolio of GRC (Governance, Risk, and Compliance) projects demonstrating end-to-end security analysis for a fictional small business, Hops & Co. — a craft beer bar with 10-15 staff, one site, and no dedicated IT staff.
 
-## Case study
-All projects use one fictional company: **Hops & Co**, a craft beer bar in the Western Algarve with 10 staff, a cloud POS, guest and staff Wi-Fi, two booking platforms and CCTV.
-Full details: [Company profile](00-company-profile/README.md)
+## About this portfolio
+
+This portfolio walks through a complete GRC lifecycle for a fictional SME:
+
+1. **Risk Register** — identifying and scoring 19 risks across the business.
+2. **NIST CSF 2.0 Mapping** — translating those risks into a recognised framework.
+3. **Incident Response Playbook** — writing a practical, actionable response procedure for the highest-impact scenario (ransomware).
+4. **Vulnerability Assessment Report** — assessing the overall security posture and prioritising remediation.
+
+Each project builds on the last, showing a coherent thought process from risk identification through to remediation planning.
 
 ## Projects
 
-| # | Project | Status | Skills shown |
-|---|---|---|---|
-| 1 | [Risk register](01-risk-register/README.md) | Complete | Risk assessment, scoring, treatment planning |
-| 2 | [NIST CSF 2.0 control mapping](02-nist-csf-mapping/README.md) | Planned | Frameworks, gap analysis |
-| 3 | [Incident response playbook](03-incident-response-playbook/README.md) | Planned | Incident handling, documentation |
-| 4 | [Vulnerability scan report](04-vulnerability-report/README.md) | Planned | Vulnerability management, prioritisation |
+| # | Project | What it shows |
+|---|---|---|
+| 1 | [Risk Register](01-risk-register/) | Risk identification, scoring, and treatment planning |
+| 2 | [NIST CSF 2.0 Mapping](02-nist-csf-mapping/) | Translating risks into a recognised framework |
+| 3 | [Incident Response Playbook](03-incident-response-playbook/) | Practical, scenario-specific response procedures |
+| 4 | [Vulnerability Assessment Report](04-vulnerability-assessment/) | Security posture assessment and remediation planning |
 
-## Skills
-Risk management, NIST CSF 2.0, GDPR awareness, incident response, vulnerability prioritisation, Excel, Markdown/GitHub documentation.
+## Key insight
 
-## Contact
-www.linkedin.com/in/nathan-gale | jngale1@gmail.com
+Across all four projects, a consistent theme emerges: Hops & Co.'s security posture is heavily weighted towards **preventive controls** (MFA, patching, segmentation) but weak on **detective and responsive capability** (monitoring, incident response, tested backups). This is a common pattern for small businesses with limited IT resources, and it's the central finding that ties the portfolio together.
 
-*Note: Hops & Co is fictional. No real company data is used in this repository.*
+## Skills demonstrated
+
+- Risk identification and scoring
+- Framework mapping (NIST CSF 2.0)
+- Incident response planning
+- Vulnerability assessment and remediation prioritisation
+- Clear, practical documentation for non-technical stakeholders
